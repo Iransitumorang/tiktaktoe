@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  devops-dua:
+    container_name: devops-dua
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:80"
+    restart: unless-stopped
